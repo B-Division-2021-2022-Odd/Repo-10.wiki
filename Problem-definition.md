@@ -1,5 +1,5 @@
 Table 1:Question and Answers
-|Sl no.|Questions                                              |Answers                             |Objective/Functions/Constraints|
+|Sl no.|Questions   |Answers       |Objective/Functions/Constraints|
 |01|What should be the budget of the model|Under 3000|Constraint|
 |02|What should be the area to set up the model|3ft*3ft*3ft|constraint|
 |03|Should the model be portable or fixed|Portable|Objective|
