@@ -31,7 +31,7 @@
 |06    |6-7 planets should be displayed|
 |07    |The distance between the planets should be 5cms|
 
-Problem Defination
+PROBLEM DEFINATION
 
 The budget of the model should be under 3000,The area to set up the model should be 3ft*3ft*3ft*,the size  of the model should be 2ft*3ft*1ft*,the time taken for one revolution should be 10-15 min, the deadline for building the model should be 1 month, 6-7 planets should be displayed, the distance between the planets should be 5cms.
  
