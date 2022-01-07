@@ -37,6 +37,7 @@
 |07    |The distance between the planets should be 5cms|
 
 |Sl no.|Functions|
+|------|---------|
 |01|The machine should be battery operated|
 |02|The model should be display the time|
 |03|The model should be work on the basis of user|
