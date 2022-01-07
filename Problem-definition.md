@@ -40,9 +40,9 @@
 |------|---------|
 |01|The machine should be battery operated|
 |02|The model should be display the time|
-|03|The model should be work on the basis of user|
+|03|The model should  work on the basis of user|
 
 PROBLEM DEFINATION
 Design the solar system model which should be portable , light weighted as much as possible , multicoloured , and it should be aesthetically pleasing.
-The budget of the model should be under 3000,The area to set up the model should be 3ft*3ft*3ft*,the size  of the model should be 2ft*3ft*1ft*,the time taken for one revolution should be 10-15 min, the deadline for building the model should be 1 month, 6-7 planets should be displayed, the distance between the planets should be 5cms.The model should be battery operated , time should be displayed , the model should be work on the basis on the user. 
+The budget of the model should be under 3000,The area to set up the model should be 3ft*3ft*3ft*,the size  of the model should be 2ft*3ft*1ft*,the time taken for one revolution should be 10-15 min, the deadline for building the model should be 1 month, 6-7 planets should be displayed, the distance between the planets should be 5cms.The model should be battery operated , time should be displayed , the model should  work on the basis on the user. 
  
