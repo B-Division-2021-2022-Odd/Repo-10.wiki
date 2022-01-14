@@ -20,7 +20,7 @@
 |14    |Any additional function you would like to specify |no| Function|
 |15    |Should the machine work on the basis of user input | yes |Function|
 |16|what mechanism is used for rotation|DC motors|Function|
-|17|What would be the mechanism used in revolution of the planets|Function|
+|17|What would be the mechanism used in revolution of the planets|Linkage mechanism|Function|
 
 
 
