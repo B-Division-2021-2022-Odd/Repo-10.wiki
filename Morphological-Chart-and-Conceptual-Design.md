@@ -14,8 +14,9 @@
 |||Display the QR code| 
 |5|Stop|Turn off the system|
 
+***
 
-![Design](https://drive.google.com/file/d/1IsapSLxf9NfwS-CVP2fLYdq6vye2BhJy/view?usp=sharing)
+`|![Design](https://www.linkpicture.com/view.php?img=LPic61e25407351bd915083649)`|
 
 
 #3.2 MORPHOLOGICAL CHART
@@ -27,3 +28,4 @@
 |4|Choose a random RPM|Default setting|Touch sensor|Mobile app|LCD screen|
 |5|Turn off the device|Switch|Timer|mobile app|Remote controlled|
 
+![Design](https://www.linkpicture.com/view.php?img=LPic61e25407351bd915083649)
