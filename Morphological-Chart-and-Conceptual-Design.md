@@ -1,4 +1,4 @@
-#3.1 ESTABLISHING FUNCTIONS
+1. #3.1 ESTABLISHING FUNCTIONS
 |Sl. no.|Functions from user perspective |Functions from Designer perspective|
 |-------|--------------------------------|-----------------------------------|
 |1|Accept user input|Accept response|
@@ -28,4 +28,3 @@
 |4|Choose a random RPM|Default setting|Touch sensor|Mobile app|LCD screen|
 |5|Turn off the device|Switch|Timer|mobile app|Remote controlled|
 
-![Design](https://www.linkpicture.com/view.php?img=LPic61e25407351bd915083649)
