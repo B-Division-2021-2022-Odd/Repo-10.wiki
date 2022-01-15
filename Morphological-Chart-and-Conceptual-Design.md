@@ -16,8 +16,7 @@
 
 ***
 
-`|![Design](https://www.linkpicture.com/view.php?img=LPic61e25407351bd915083649)`|
-
+blob:https://web.whatsapp.com/5489c520-ef64-4362-bb87-cda9be3e3db0
 
 #3.2 MORPHOLOGICAL CHART
 |Slno|Subfunctions|Means 1|Means 2|Means 3|Means 4|
