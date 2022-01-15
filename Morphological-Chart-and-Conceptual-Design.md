@@ -16,7 +16,7 @@
 
 ***
 #3.1 Function tree
-
+![](blob:https://web.whatsapp.com/0ca15c37-96b8-4b8f-863c-abc2428e5605)
 
 #3.2 MORPHOLOGICAL CHART
 |Slno|Subfunctions|Means 1|Means 2|Means 3|Means 4|
