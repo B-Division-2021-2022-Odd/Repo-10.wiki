@@ -16,7 +16,7 @@
 
 ***
 #3.1 Function
-
+![](https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/IMG-20220115-WA0037.jpg)
 #3.2 MORPHOLOGICAL CHART
 |Slno|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----|------------|-------|-------|-------|-------|
