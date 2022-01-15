@@ -15,14 +15,15 @@
 |5   |Stop|Turn off the system|
 
 ***
+#3.1 Function tree
 
 
 #3.2 MORPHOLOGICAL CHART
 |Slno|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----|------------|-------|-------|-------|-------|
-|1|Accept user|Switch|Touch sensor|Proximity sensor|Mobile app|
-|2|Display the response|LED display||Buzzer|Colour indications|Speaker|
-|3|Indicate number of planets with RPM|LED display|Mobile app|
-|4|Choose a random RPM|Default setting|Touch sensor|Mobile app|LCD screen|
-|5|Turn off the device|Switch|Timer|mobile app|Remote controlled|
+|1|Accept user|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYXLnDT0ZWpIvGpjSMBQAFcX_3Qr_ubvuRQw&usqp=CAU)Switch|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuC7PW37ZcJH7knPXRrcGiQC6ZiMZkNoqfUg&usqp=CAU) Touchsensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGkSiSzZheWPrR6_ngYuGbWrnbPr1IA-Wd9w&usqp=CAU)Proximity sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqpLXAOu0drOXsMqlBQyqzx40kXBOOx9vGUw&usqp=CAU)Mobile app|
+|2|Display the response|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7mREnsKbvy_jO5rrSwHO6vecIo9zQj9lqEg&usqp=CAU)LED display|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkXG9WgqdGEPBL_MLryuANmJ_U-sMo1Sk9qQ&usqp=CAU)Buzzer|Colour indications|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV1NF3Uk82Xe4Z6z2eJ1pjRTs9MHpSwOCHsg&usqp=CAU)Speaker|
+|3|Indicate number of planets with RPM|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWEbedI7wLNk0YtVHTA6c4wkJtq3CQUXWyTg&usqp=CAU)LED display|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOc2T6GjwXQ8d1QunGgEcGC0V3JW3qj-H9ZA&usqp=CAU)Mobile app|
+|4|Choose a random RPM|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSClNVB_iR0FhT_hPbIqP41x4uKkpjEmY5sCw&usqp=CAU)Default setting|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsLAINlvac_5uCUd0eeO9LqtR85kYjChQDFw&usqp=CAU)Touch sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwgioS2F_04QrM5nKg3sVTb_bLyLYzE3TssA&usqp=CAU)Mobile app|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcQhVGwkRfXFCmZUCurLxWfI7AjEwNDiZo1g&usqp=CAU)LCD screen|
+|5|Turn off the device|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd59ssPdaOU22y_5AL16U0HRVTuwx4AyIM4w&usqp=CAU)Switch|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5-AtKBotbrmVhJEisPwQhR2c54pVPQ3npAQ&usqp=CAU)Timer|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhdpINtqy67d0y8OAfTwVuPL-nOBWpb9erTg&usqp=CAU)mobile app|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_JlJsGbTXAS1Zhw1u_1rwCt0ef-I8et-N2A&usqp=CAU)Remote controlled|
 
