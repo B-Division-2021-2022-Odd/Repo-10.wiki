@@ -13,8 +13,8 @@
 |4|Associate with document created|pause on going actions|
 |||Display the QR code| 
 |5|Stop|Turn off the system|
+![Design](C:\Users\Nayan\Desktop)
 
-![Design](https://drive.google.com/file/d/1IsapSLxf9NfwS-CVP2fLYdq6vye2BhJy/view?usp=sharing)
 
 #3.2 MORPHOLOGICAL CHART
 |Slno|Subfunctions|Means 1|Means 2|Means 3|Means 4|
