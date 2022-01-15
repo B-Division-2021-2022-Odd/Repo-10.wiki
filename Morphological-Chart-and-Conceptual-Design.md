@@ -1,4 +1,4 @@
-|1. #3.1 ESTABLISHING FUNCTIONS|
+###  3.1 ESTABLISHING FUNCTIONS
 |Slno|Functions from user perspective |Functions from Designer perspective|
 |----|--------------------------------|-----------------------------------|
 |1   |Accept user input|Accept response|
@@ -15,9 +15,11 @@
 |5   |Stop|Turn off the system|
 
 ***
-#3.1 Function
+### 3.2 FUNCTION TREE
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/IMG-20220115-WA0037.jpg)
-#3.2 MORPHOLOGICAL CHART
+
+
+### 3.3 MORPHOLOGICAL CHART
 |Slno|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----|------------|-------|-------|-------|-------|
 |1|Accept user|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYXLnDT0ZWpIvGpjSMBQAFcX_3Qr_ubvuRQw&usqp=CAU)Switch|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuC7PW37ZcJH7knPXRrcGiQC6ZiMZkNoqfUg&usqp=CAU) Touchsensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGkSiSzZheWPrR6_ngYuGbWrnbPr1IA-Wd9w&usqp=CAU)Proximity sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqpLXAOu0drOXsMqlBQyqzx40kXBOOx9vGUw&usqp=CAU)Mobile app|
