@@ -4,7 +4,7 @@ Team information
 |1|Srusti R Shirolkar|01fe21bbt012|052|01fe21bbt012@Kletech.ac.in|8088483589|
 |2|Pruhviraj||||9448368874|
 |3|Nandini ||||||886704008|
-|4|Tajreed|01fe21bme029|029|01fe21bme@kletech.ac.in|7899041144|
+|4|Tajreed|01fe21bme029|029|01fe21bme029@kletech.ac.in|7899041144|
 
 
 #Welcome
