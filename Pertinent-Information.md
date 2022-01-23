@@ -12,6 +12,10 @@ Team information
 |------|-------|-----------------|----------|--------------------|---------|--------------------------------|
 |01|Earthquake alarm|can provide warning of ground shaking during an earthquake|av battery,av battery clip connector,on\off switch,cardboard,copper wire,buzzer,safety pin|the vibration detected by the vibration censor cause moment of pendulum that triggers the sound of the bell|https://youtu.be/ZlsqmnkNNZQ|223 ,Nandini|
 |02|Aircooler|reverse heat engine|plastic container,dc motor,propeller,9V Battery with connector,hot glue gun,switch,ice cubs|evaporative cooling where in evaporation of water is used to cool the air|https://youtu.be/L-zXbrQ91ao|223 ,Nandini|
+|S no|Project/Ideas|Functions/Working|Components|Mechanisms/Principle|Link|roll number|name|
+|----|-------------|-----------------|----------|--------------------|----|-----------|----|
+|01|Ultra sonic glasses|To measure the required distance between the user and the object for blind person|A pair of glasses and an obstacle detection modulea processing unit, an output device|Ultrasonic sensors work by sending out a sound wave at a frequency above the range of human hearing|https://hacksterio.s3.amazonaws.com/uploads/attachments/366794/schematic_gHl916oi0N.jpg|213|Pruthviraj.U.N|
+|02|UT Tesla coil|Tesla coils are used as leak detectors in scientific high vacuum systems and igniters in arc welders|Magnetic wire a.k.a Enameled copper wire,22K Resistor,2N2222 Transistor,LED,Ordinary breadboard wire,Any non conductive cylindrical object,9V Battery (or 5V Supply),Breadboard|The Tesla coil works with the principle of Electromagnetic Induction|https://theorycircuit.com/wp-content/uploads/2019/06/mini-tesla-coil-circuit-diagram.png|213|Pruthviraj.U.N|
 
 |sl no.|Project/Idea|Function/working|Components|Mechanism|Link/cite|Team member roll no. and name|
 |------|------------|----------------|----------|---------|---------|-----------------------------|
