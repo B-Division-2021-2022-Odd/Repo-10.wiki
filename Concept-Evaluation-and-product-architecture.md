@@ -25,7 +25,9 @@
 ||Use of standard parts|0|The size of model is not apt|
 ||cost|7|cost effective| 
 
+## PUGH CHART
 
+![](blob:https://web.whatsapp.com/ba5746f5-aefc-4157-bf51-6a4d446c3afe)
 
 
 
