@@ -29,13 +29,13 @@
 
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/PUGH%20CHART.jpeg)
 
-#FINAL DESIGN
+###FINAL DESIGN
 
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/FINAL%20DESIGN.jpeg)
 
 
 
-# Subsystem list
+#### Subsystem list
 |sl no.|Subsystem|
 |------|---------|
 |1|User input selection for revolution|
