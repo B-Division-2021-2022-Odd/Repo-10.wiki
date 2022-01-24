@@ -36,5 +36,5 @@
 |sl no.|Subsystem|
 |------|---------|
 |1|User input selection for revolution|
-||Exhibit rotary motion|
-||Associate with document created|
+|2|Exhibit rotary motion|
+|3|Associate with document created|
