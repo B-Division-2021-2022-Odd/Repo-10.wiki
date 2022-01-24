@@ -28,7 +28,7 @@
 ## PUGH CHART
 https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/FINAL%20DESIGN.jpeg
 
-
+![](https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/FINAL%20DESIGN.jpeg)
 
 
 
