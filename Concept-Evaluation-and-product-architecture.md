@@ -7,8 +7,7 @@
 |Use of standard parts|4|
 |Cost|7|
 
-
-4.1 Justification for score given
+# Justification for score given
 |Design no.|Objectives|Score allocated|Justification for the score|
 |----------|----------|---------------|---------------------------|
 |1|Safety|0|Its not safe enough ,as a lot of gears are used|
@@ -33,7 +32,7 @@
 
 
 
-4.5 Subsystem list
+# Subsystem list
 |sl no.|Subsystem|
 |------|---------|
 |1|User input selection for revolution|
