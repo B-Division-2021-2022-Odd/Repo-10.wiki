@@ -1,4 +1,14 @@
-5.1 Justification for score given
+# Assign Weights to the objective:
+|objective|Weights|
+|---------|-------|
+|Safety|2|
+|Ease of use|6|
+|portability|5|
+|Use of standard parts|4|
+|Cost|7|
+
+
+4.1 Justification for score given
 |Design no.|Objectives|Score allocated|Justification for the score|
 |----------|----------|---------------|---------------------------|
 |1|Safety|0|Its not safe enough ,as a lot of gears are used|
