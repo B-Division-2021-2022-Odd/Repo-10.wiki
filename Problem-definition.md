@@ -1,8 +1,3 @@
-
-
-The goal of this Interactive science of model is to demonstrate the the newly discovered planets and mention specialties about each one of them.
-
-
 # 1.1 Question and Answer
 |Table 1 : Question and answer|
 |-----------------------------|
@@ -38,7 +33,7 @@ The goal of this Interactive science of model is to demonstrate the the newly di
 |01|The model should be portable|
 |02|The model should be multi color|
 |03|The model should be aesthetically pleasing|
- 
+|04|The weight of model should be as less as possible|
 # 1.3 Identifying Client's Constraints
 
 |Table 2:Constraints identified|
