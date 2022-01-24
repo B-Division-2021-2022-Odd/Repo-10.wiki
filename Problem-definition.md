@@ -35,7 +35,7 @@
 |03|The model should be aesthetically pleasing|
 |04|The weight of model should be as less as possible|
 
-Problem definition version1.1:-
+### problem definition version 1.1:-
 Design a model that should be portable , light weighted as much as possible , multicolored , and it should be aesthetically pleasing.
 
 # 1.3 Identifying Client's Constraints
@@ -53,7 +53,7 @@ Design a model that should be portable , light weighted as much as possible , mu
 |06    |5 planets should be displayed|
 |07    |The distance between the planets should be 5cms|
   
-problem definition version 1.2:-
+### problem definition version 1.2:-
 Design a model that should be portable , light weighted as much as possible , multicolored , and it should be aesthetically pleasing.
 The budget of the model should be under 3000,The area to set up the model should be 3ft*3ft*3ft*,the size  of the model should be 2ft*3ft*1ft*,the time taken for one revolution should be 10-15 min,linkage mechanism shall be used to revolutionary motion of the planet,An online document shall be associated with every planet emphasising on distinct features of the newly discovered planets.  the deadline for building the model should be 1 month, 5 planets should be displayed, the distance between the planets should be 5cms.
 
@@ -71,7 +71,7 @@ Table 2 : Functions Identified
 |04|DC motors shall be used for rotation|
 |05|Linkage mechanism is  used in revolution of the planets|
 
-Problem definition version 1.3:-
+### Problem definition version 1.3:-
 Design a solar system model which should be portable , light weighted as much as possible , multicolored , and it should be aesthetically pleasing.
 The budget of the model should be under 3000,The area to set up the model should be 3ft*3ft*3ft*,the size  of the model should be 2ft*3ft*1ft*,the time taken for one revolution should be 10-15 min,linkage mechanism shall be used to revolutionary motion of the planet,An online document shall be associated with every planet emphasising on distinct features of the newly discovered planets.  the deadline for building the model should be 1 month, 5 planets should be displayed, the distance between the planets should be 5cms. The model should be battery operated , time should be displayed , the model should  work on the basis of the user input , DC motors should be used for rotation , linkage mechanism is used in revolution of the planet. 
  
