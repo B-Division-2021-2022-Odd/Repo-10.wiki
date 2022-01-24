@@ -27,7 +27,7 @@
 |3|Indicate number of planets with RPM|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWEbedI7wLNk0YtVHTA6c4wkJtq3CQUXWyTg&usqp=CAU)LED display|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOc2T6GjwXQ8d1QunGgEcGC0V3JW3qj-H9ZA&usqp=CAU)Mobile app|
 |4|Choose a random RPM|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSClNVB_iR0FhT_hPbIqP41x4uKkpjEmY5sCw&usqp=CAU)Default setting|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsLAINlvac_5uCUd0eeO9LqtR85kYjChQDFw&usqp=CAU)Touch sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwgioS2F_04QrM5nKg3sVTb_bLyLYzE3TssA&usqp=CAU)Mobile app|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcQhVGwkRfXFCmZUCurLxWfI7AjEwNDiZo1g&usqp=CAU)LCD screen|
 |5|Turn off the device|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd59ssPdaOU22y_5AL16U0HRVTuwx4AyIM4w&usqp=CAU)Switch|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5-AtKBotbrmVhJEisPwQhR2c54pVPQ3npAQ&usqp=CAU)Timer|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhdpINtqy67d0y8OAfTwVuPL-nOBWpb9erTg&usqp=CAU)mobile app|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_JlJsGbTXAS1Zhw1u_1rwCt0ef-I8et-N2A&usqp=CAU)Remote controlled|
-|6|Mechanism for revolution|Linkage mechanism|
+|6|Mechanism for revolution|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRID802sHttMhc80UcVBaP-2QHbpM3wqQvmyQ&usqp=CAU)Linkage mechanism|
 
 
 ### 3.4 Conceptual Design
