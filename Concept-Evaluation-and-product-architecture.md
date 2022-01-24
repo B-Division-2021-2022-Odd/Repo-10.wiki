@@ -29,6 +29,7 @@
 
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/PUGH%20CHART.jpeg)
 
+#FINAL DESIGN
 ![](https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/FINAL%20DESIGN.jpeg)
 
 
