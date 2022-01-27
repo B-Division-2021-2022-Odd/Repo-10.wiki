@@ -24,6 +24,10 @@
 ||Ease of use|6|As the complexity is low its user friendly|
 ||Use of standard parts|0|The size of model is not apt|
 ||cost|7|cost effective| 
+|4|Safety|Datum||
+||Ease of use|datum||
+||Use of standard parts|datum||
+||Cost|datum||
 
 ## PUGH CHART
 
