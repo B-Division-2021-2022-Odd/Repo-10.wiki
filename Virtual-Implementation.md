@@ -1,4 +1,12 @@
+
+#3d model
+
+
+
+##Circuit Diagram
+
 #Bill of Material
+
 |Subsystem|Parts|Material|Description of part|Quantity required|Price in rs.|
 |---------|-----|--------|-------------------|-----------------|------------|
 |Rotation|Pole|Acrylic |15cm height,1.5 cm radius|2||
@@ -8,4 +16,3 @@
 
 
 
-![Flowchart](https://github.com/B-Division-2021-2022-Odd/Repo-10/blob/main/flowchart.jpeg)
