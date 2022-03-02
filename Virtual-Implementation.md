@@ -5,7 +5,9 @@
 
 ##Circuit Diagram
 
-#Bill of Material
+###Flowchart
+
+####Bill of Material
 
 |Subsystem|Parts|Material|Description of part|Quantity required|Price in rs.|
 |---------|-----|--------|-------------------|-----------------|------------|
